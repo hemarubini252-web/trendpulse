@@ -1,0 +1,21 @@
+# Part 1 Project Notes
+
+## Data Processing
+- Loaded US, GB and IN YouTube trending datasets.
+- Combined 117,217 video records.
+- Converted numeric fields and dates.
+- Created category and channel summaries.
+
+## Analysis
+- Analysed video title features.
+- Built a rule-based video classifier.
+- Counted classification results.
+
+## Classification
+- High Engagement: 63,682
+- Viral: 43,289
+- Steady: 7,270
+- Low: 2,976
+
+## Completion
+- Part 1 documentation verified and completed.
