@@ -1,0 +1,5 @@
+stage,threshold_views,video_country_pairs
+All valid video-country pairs,0.0,15059
+At or above median views,263545.0,7530
+At or above 75th percentile,667908.0,3765
+At or above 90th percentile,1628287.2000000011,1506
