@@ -1,0 +1,14 @@
+categories: 17
+videos: 14699
+trending_records: 46000
+countries: GB, IN, US
+country_record_counts: {'GB': 15000, 'IN': 15000, 'US': 16000}
+duplicate_video_ids: 0
+duplicate_video_country_date_keys: 0
+videos_missing_category: 0
+records_missing_video: 0
+missing_values_categories: 0
+missing_values_videos: 0
+missing_values_records: 0
+trending_date_min: 2017-11-14
+trending_date_max: 2018-02-01
