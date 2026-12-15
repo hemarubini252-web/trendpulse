@@ -1,0 +1,43 @@
+category_name,country,record_count,average_views
+Autos & Vehicles,GB,345,222282.44
+Autos & Vehicles,IN,259,329029.2
+Autos & Vehicles,US,403,297132.79
+Comedy,GB,937,504615.22
+Comedy,IN,962,722128.83
+Comedy,US,1359,587646.3
+Education,GB,467,257606.46
+Education,IN,619,489267.26
+Education,US,559,310392.85
+Entertainment,GB,2826,817484.06
+Entertainment,IN,5093,964959.61
+Entertainment,US,4351,880449.42
+Film & Animation,GB,710,797980.03
+Film & Animation,IN,768,551916.55
+Film & Animation,US,819,411683.27
+Gaming,GB,603,495366.67
+Gaming,IN,655,578476.27
+Gaming,US,799,464045.97
+Howto & Style,GB,586,218319.44
+Howto & Style,IN,530,371382.99
+Howto & Style,US,709,313337.85
+Music,GB,4990,3728698.36
+Music,IN,2281,2449175.97
+Music,US,3039,2864733.21
+News & Politics,GB,533,233975.92
+News & Politics,IN,1138,345883.94
+News & Politics,US,751,225067.63
+People & Blogs,GB,1292,438151.07
+People & Blogs,IN,1093,561930.62
+People & Blogs,US,1419,645957.18
+Pets & Animals,GB,309,275088.5
+Pets & Animals,IN,286,385024.67
+Pets & Animals,US,318,390569.41
+Science & Technology,GB,469,332916.93
+Science & Technology,IN,543,395370.93
+Science & Technology,US,550,337808.89
+Sports,GB,676,284495.08
+Sports,IN,583,535206.39
+Sports,US,662,326267.45
+Travel & Events,GB,257,221495.51
+Travel & Events,IN,190,281037.34
+Travel & Events,US,262,198942.81
